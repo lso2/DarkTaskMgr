@@ -5,7 +5,7 @@
 ![C#](https://img.shields.io/badge/C%23-7.3-239120.svg?logo=csharp&logoColor=white)
 ![UI](https://img.shields.io/badge/UI-WPF-1f6feb.svg)
 ![Version](https://img.shields.io/badge/Version-1.1.0-success.svg)
-![License](https://img.shields.io/badge/License-GPLv3-blue.svg)
+![License](https://img.shields.io/badge/License-Source--available-blue.svg)
 
 A dark-theme Task Manager for Windows 10. DarkTaskMgr reproduces the layout and every tab of the built-in Task Manager in the dark theme Windows 10 never shipped, and refines a few things along the way. It runs locally as a single app, needs no runtime to install because .NET Framework 4.8 ships with Windows, and asks for administrator rights only when an action genuinely needs them.
 
@@ -230,6 +230,8 @@ DarkTaskMgr/
 
 ## Contributing
 
+Pull requests are welcome. Contributed code becomes part of DarkTaskMgr and belongs to PlexPixel. [CONTRIBUTING.md](.github/CONTRIBUTING.md) has the terms.
+
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
 3. Make your changes (keep to documented counters and the existing C# 7.3 / .NET Framework 4.8 target)
@@ -246,7 +248,12 @@ PlexPixel ([plexpixel.com](https://plexpixel.com))
 
 Copyright (C) 2026 PlexPixel
 
-DarkTaskMgr is licensed under the GNU General Public License version 3 (GPL-3.0-only). The full text is in [LICENSE](LICENSE). Sections 15 and 16 of the license disclaim any warranty and limit liability.
+DarkTaskMgr is source-available under the PlexPixel Community License 1.0. The full text is in [LICENSE](LICENSE), and it is the text that applies.
+
+- **Allowed:** using DarkTaskMgr for free at home and at work, reading the code, building it unmodified, changing a copy for your own personal, non-work use as one person, and forking it to send a pull request.
+- **Not allowed:** using a changed copy for work, publishing, sharing, renaming or selling a copy or a modified version, publishing patches or prompts that make one, using the code in another product, and using AI to turn the code into another product.
+
+The DarkTaskMgr and PlexPixel names and logos are not licensed.
 
 ---
 

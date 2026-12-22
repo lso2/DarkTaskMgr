@@ -34,6 +34,8 @@ OutputBaseFilename=DarkTaskMgrSetup
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
+; Setup continues only after the license is accepted.
+LicenseFile=LICENSE
 ArchitecturesInstallIn64BitMode=x64
 ArchitecturesAllowed=x64
 CloseApplications=yes
@@ -49,7 +51,7 @@ Name: "deskmenu"; Description: "Add 'Dark Task Manager' to the desktop right-cli
 
 [Files]
 Source: "DarkTaskMgr\bin\x64\{#Config}\{#MyAppExe}"; DestDir: "{app}"; Flags: ignoreversion
-; The GPLv3 text is installed with the program.
+; The license is installed with the program.
 Source: "LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"; Flags: ignoreversion
 
 [Icons]
@@ -68,3 +70,10 @@ Filename: "{app}\{#MyAppExe}"; Description: "Launch DarkTaskMgr"; Flags: nowait 
 
 [UninstallRun]
 Filename: "{cmd}"; Parameters: "/c taskkill /im {#MyAppExe} /f"; Flags: runhidden; RunOnceId: "StopDarkTaskMgr"
+
+[Code]
+// The license page opens with nothing agreed to, on a first install and on an upgrade.
+procedure InitializeWizard;
+begin
+  WizardForm.LicenseNotAcceptedRadio.Checked := True;
+end;
