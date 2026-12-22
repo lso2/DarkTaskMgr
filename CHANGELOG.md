@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2
+
+- Removed the build folder path from the program file.
+
 ## 1.0.0
 
 First release.

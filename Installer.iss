@@ -9,7 +9,7 @@
 ; works) so DarkTaskMgr.exe exists, then open this file in Inno Setup and press Compile.
 
 #define MyAppName "DarkTaskMgr"
-#define MyAppVersion "1.1.1"
+#define MyAppVersion "1.1.2"
 #define MyAppPublisher "PlexPixel"
 #define MyAppExe "DarkTaskMgr.exe"
 

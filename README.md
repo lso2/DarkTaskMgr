@@ -4,7 +4,7 @@
 ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4.svg?logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-7.3-239120.svg?logo=csharp&logoColor=white)
 ![UI](https://img.shields.io/badge/UI-WPF-1f6feb.svg)
-![Version](https://img.shields.io/badge/Version-1.1.0-success.svg)
+![Version](https://img.shields.io/badge/Version-1.1.2-success.svg)
 ![License](https://img.shields.io/badge/License-Source--available-blue.svg)
 
 A dark-theme Task Manager for Windows 10. DarkTaskMgr reproduces the layout and every tab of the built-in Task Manager in the dark theme Windows 10 never shipped, and refines a few things along the way. It runs locally as a single app, needs no runtime to install because .NET Framework 4.8 ships with Windows, and asks for administrator rights only when an action genuinely needs them.
